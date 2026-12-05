@@ -119,14 +119,28 @@ Check out the [places](../PANOmap/places360.html) my Insta360 and I have been to
 
     </div>
 
+    <div class="slide-wrapper">
+        <img src="/images/Life/20261205.jpg" alt="HalfMarathon2026" style="object-position: center 45%;">
+        
+        <div class="overlay-box results-overlay">
+            <h4>Singapore Half Marathon 2026</h4>
+            <strong>Net Time:</strong> 02:03:05<br>
+        </div>
+
+    </div>
+
 </div>
 
 Find me on [Strava](https://strava.app.link/xoFAk9Hf40b).
 
-02-12-2023 / 10K / 00:54:49 / 00:52:49 / Hong Kong<br>
-01-21-2024 / Half Marathon / 01:51:59 / 01:50:31 / Hong Kong<br>
-02-09-2025 / Marathon / 04:40:25 / 04:34:55 / Hong Kong<br>
-01-18-2026 / Marathon / 03:51:05 / 03:46:55 / Hong Kong
+| Date | Race | Gun | Net |
+|:-----|:-----|----:|----:|
+| 2023-02-12 | Hong Kong · 10K | 00:54:49 | **00:52:49** |
+| 2024-01-21 | Hong Kong · Half Marathon | 01:51:59 | **01:50:31** |
+| 2025-02-09 | Hong Kong · Marathon | 04:40:25 | **04:34:55** |
+| 2026-01-18 | Hong Kong · Marathon | 03:51:05 | **03:46:55** |
+| 2026-12-05 | Singapore · Half Marathon | 02:05:41 | **02:03:05** |
+{: style="font-size: 0.8em; width: auto;"}
 
 ## My plant specimen
 
