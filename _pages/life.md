@@ -83,6 +83,18 @@ Check out the [places](../PANOmap/places360.html) my Insta360 and I have been to
         padding: 0;
         text-shadow: 1px 1px 2px rgba(0,0,0, 0.8);
     }
+
+    .pill {
+        display: inline-block;
+        margin-left: 6px;
+        padding: 0 8px;
+        border-radius: 999px;
+        background-color: #eef1f4;
+        color: #555;
+        font-size: 0.85em;
+        line-height: 1.6;
+        white-space: nowrap;
+    }
 </style>
 
 ## I run
@@ -120,7 +132,7 @@ Check out the [places](../PANOmap/places360.html) my Insta360 and I have been to
     </div>
 
     <div class="slide-wrapper">
-        <img src="/images/Life/20261205.jpg" alt="HalfMarathon2026" style="object-position: center 45%;">
+        <img src="/images/Life/20261205.jpg" alt="HalfMarathon2026">
         
         <div class="overlay-box results-overlay">
             <h4>Singapore Half Marathon 2026</h4>
@@ -134,12 +146,12 @@ Check out the [places](../PANOmap/places360.html) my Insta360 and I have been to
 Find me on [Strava](https://strava.app.link/xoFAk9Hf40b).
 
 | Date | Race | Gun | Net |
-|:-----|:-----|----:|----:|
-| 2023-02-12 | Hong Kong · 10K | 00:54:49 | **00:52:49** |
-| 2024-01-21 | Hong Kong · Half Marathon | 01:51:59 | **01:50:31** |
-| 2025-02-09 | Hong Kong · Marathon | 04:40:25 | **04:34:55** |
-| 2026-01-18 | Hong Kong · Marathon | 03:51:05 | **03:46:55** |
-| 2026-12-05 | Singapore · Half Marathon | 02:05:41 | **02:03:05** |
+|:-----|:-----|:----|:----|
+| 2023-02-12 | 10K <span class="pill">Hong Kong</span> | 00:54:49 | **00:52:49** |
+| 2024-01-21 | Half Marathon <span class="pill">Hong Kong</span> | 01:51:59 | **01:50:31** |
+| 2025-02-09 | Marathon <span class="pill">Hong Kong</span> | 04:40:25 | **04:34:55** |
+| 2026-01-18 | Marathon <span class="pill">Hong Kong</span> | 03:51:05 | **03:46:55** |
+| 2026-12-05 | Half Marathon <span class="pill">Singapore</span> | 02:05:41 | **02:03:05** |
 {: style="font-size: 0.8em; width: auto;"}
 
 ## My plant specimen
