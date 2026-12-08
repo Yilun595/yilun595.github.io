@@ -235,7 +235,7 @@
     <script>
         // --- 1. SETUP MAP ---
         // Start centered on Hong Kong
-        var map = L.map('map', { zoomControl: false }).setView([22.3593, 114.1694], 11);
+        var map = L.map('map', { zoomControl: false, worldCopyJump: true }).setView([22.3593, 114.1694], 11);
 
         // Base map without names; place/country names live on a separate toggleable layer
         L.tileLayer('https://{s}.basemaps.cartocdn.com/light_nolabels/{z}/{x}/{y}{r}.png?key=cb1_2zwh_1_5895a790f9ebff7e97e7e64e', {
@@ -397,13 +397,17 @@
             animate: true
         });
 
+        // Add each marker on the main world and on the copies to its left and right,
+        // so markers keep repeating as the map wraps around horizontally.
         locations.forEach(function(loc) {
-            var marker = L.marker([loc.lat, loc.lng], {icon: blackPlusIcon});
-            marker.bindTooltip(loc.title);
-            marker.on('click', function() {
-                openPano(loc.img, loc.title);
+            [-360, 0, 360].forEach(function(offset) {
+                var marker = L.marker([loc.lat, loc.lng + offset], {icon: blackPlusIcon});
+                marker.bindTooltip(loc.title);
+                marker.on('click', function() {
+                    openPano(loc.img, loc.title);
+                });
+                markers.addLayer(marker);
             });
-            markers.addLayer(marker);
         });
 
         map.addLayer(markers);
